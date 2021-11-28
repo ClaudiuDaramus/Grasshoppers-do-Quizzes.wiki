@@ -21,4 +21,4 @@ Oferirea de analize asupra rezultatelor.
 * Pus pe GitHub
 * Sa porneasca
 
-![](https://discord.com/channels/914502915798999060/914502915798999063/914502983922880532)
+![](https://discord.com/channels/914502915798999060/914502915798999063/914503390975897600)
