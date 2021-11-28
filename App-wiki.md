@@ -21,4 +21,5 @@ Oferirea de analize asupra rezultatelor.
 * Pus pe GitHub
 * Sa porneasca
 
+# Structura Proiectului
 ![](https://cdn.discordapp.com/attachments/900378385883226187/914501168561000528/Grass1.png)
