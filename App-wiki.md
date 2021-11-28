@@ -21,4 +21,4 @@ Oferirea de analize asupra rezultatelor.
 * Pus pe GitHub
 * Sa porneasca
 
-![](https://discord.com/channels/914502915798999060/914502915798999063/914503390975897600/unknown.png)
+![](https://cdn.discordapp.com/attachments/900378385883226187/914501168561000528/Grass1.png)
