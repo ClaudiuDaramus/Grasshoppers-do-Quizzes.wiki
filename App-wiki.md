@@ -20,3 +20,5 @@ Oferirea de analize asupra rezultatelor.
 * API Graphql cu o mutatie cu input type si un query cu nested types
 * Pus pe GitHub
 * Sa porneasca
+
+![Structura Clase](https://discord.com/channels/900378385883226182/900378385883226187/914501168766533684)
