@@ -21,7 +21,7 @@ Oferirea de analize asupra rezultatelor.
 * Pus pe GitHub
 * Sa porneasca
 
-#Entitati
+# Entitati
 * Quiz - Quizul in sine ce contine mai multe intrebari, o lista de rezultate posibile, si user-ul care la creat
 * Question - Modeleaza o intrebare de quiz, aceasta contine mai multe raspunsuri posibile
 * Response - Raspunsul unui user, apartine unei intrebari, contine o referinta catre rezultatul final favorabil acestui raspuns (gen political compass)
