@@ -21,5 +21,12 @@ Oferirea de analize asupra rezultatelor.
 * Pus pe GitHub
 * Sa porneasca
 
+#Entitati
+* Quiz - Quizul in sine ce contine mai multe intrebari, o lista de rezultate posibile, si user-ul care la creat
+* Question - Modeleaza o intrebare de quiz, aceasta contine mai multe raspunsuri posibile
+* Response - Raspunsul unui user, apartine unei intrebari, contine o referinta catre rezultatul final favorabil acestui raspuns (gen political compass)
+* Result - Rezultatul final al unui quiz ("Iubitor de pisici", "Linux nerd", etc.)
+* Category - Categorii posibile ale unui quiz
+* Tag - Pot fi asignate unui quiz
 # Structura Proiectului
 ![](https://cdn.discordapp.com/attachments/900378385883226187/914501168561000528/Grass1.png)
